@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hbase-demo
+
+# HBase配置
+hbase:
+  zookeeper:
+    quorum: localhost
+    port: 2181
+    znode:
+      parent: /hbase
+
+logging:
+  level:
+    root: INFO
+    com.example.hbase.demo: DEBUG
+    org.apache.hadoop.hbase: WARN
